@@ -1,0 +1,110 @@
+{
+  "brand": "Future 2030",
+  "common": {
+    "login": "Kirish",
+    "register": "Ro'yxatdan o'tish",
+    "logout": "Chiqish",
+    "email": "Email",
+    "password": "Parol",
+    "name": "Ism",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "edit": "Tahrirlash",
+    "delete": "O'chirish",
+    "create": "Yaratish",
+    "search": "Qidirish",
+    "back": "Orqaga",
+    "loading": "Yuklanmoqda...",
+    "welcome": "Xush kelibsiz",
+    "online": "Onlayn",
+    "today": "Bugun",
+    "minutes": "daqiqa",
+    "hours": "soat"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "ai": "AI O'qituvchi",
+    "vr": "VR Darslar",
+    "assess": "Baholash",
+    "robot": "Robot",
+    "parent": "Ota-ona",
+    "start": "Boshlash"
+  },
+  "sidebar": {
+    "dashboard": "Boshqaruv",
+    "lessons": "Darslar",
+    "tests": "Testlar",
+    "aichat": "AI Chat",
+    "stats": "Statistika",
+    "profile": "Profil",
+    "settings": "Sozlamalar",
+    "students": "O'quvchilar",
+    "users": "Foydalanuvchilar",
+    "system": "Tizim",
+    "monitoring": "AI Monitoring"
+  },
+  "roles": {
+    "admin": "Admin",
+    "teacher": "O'qituvchi",
+    "student": "O'quvchi",
+    "switch": "Rolni almashtirish"
+  },
+  "auth": {
+    "loginTitle": "Hisobingizga kiring",
+    "loginSubtitle": "Kelajak maktabiga xush kelibsiz",
+    "registerTitle": "Yangi hisob yarating",
+    "registerSubtitle": "Sayohatingizni boshlang",
+    "noAccount": "Hisobingiz yo'qmi?",
+    "haveAccount": "Allaqachon ro'yxatdan o'tganmisiz?",
+    "selectRole": "Rolni tanlang",
+    "demoNotice": "Demo rejim — istalgan email/parol ishlaydi",
+    "quickLogin": "Tezkor kirish"
+  },
+  "settings": {
+    "language": "Til",
+    "theme": "Mavzu",
+    "light": "Yorug'",
+    "dark": "Qorong'i",
+    "notifications": "Bildirishnomalar",
+    "system": "Tizim sozlamalari",
+    "preferences": "Afzalliklar"
+  },
+  "student": {
+    "todayLessons": "Bugungi darslar",
+    "progress": "O'qish jarayoni",
+    "weeklyActivity": "Haftalik faollik",
+    "askAi": "AI dan so'rang...",
+    "startTest": "Testni boshlash",
+    "yourScore": "Sizning bahoyingiz",
+    "studyTime": "O'qish vaqti",
+    "completed": "Bajarilgan",
+    "streak": "Ketma-ket kunlar"
+  },
+  "teacher": {
+    "totalStudents": "Jami o'quvchilar",
+    "avgScore": "O'rtacha baho",
+    "activeTests": "Faol testlar",
+    "newLesson": "Yangi dars",
+    "createTest": "Test yaratish",
+    "addQuestion": "Savol qo'shish",
+    "viewResults": "Natijalarni ko'rish",
+    "studentList": "O'quvchilar ro'yxati"
+  },
+  "admin": {
+    "totalUsers": "Jami foydalanuvchilar",
+    "activeUsers": "Faol foydalanuvchilar",
+    "systemHealth": "Tizim holati",
+    "addUser": "Foydalanuvchi qo'shish",
+    "manage": "Boshqarish",
+    "defaultLang": "Standart til",
+    "defaultTheme": "Standart mavzu"
+  },
+  "lessons": {
+    "mars": "Marsga sayohat",
+    "egypt": "Qadimgi Misr",
+    "atom": "Atom dunyosi",
+    "ocean": "Okean tubiga",
+    "ready": "Tayyor",
+    "enter": "Kirish"
+  }
+}

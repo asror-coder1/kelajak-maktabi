@@ -1,0 +1,110 @@
+{
+  "brand": "Future 2030",
+  "common": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "create": "Create",
+    "search": "Search",
+    "back": "Back",
+    "loading": "Loading...",
+    "welcome": "Welcome",
+    "online": "Online",
+    "today": "Today",
+    "minutes": "min",
+    "hours": "hours"
+  },
+  "nav": {
+    "home": "Home",
+    "ai": "AI Teacher",
+    "vr": "VR Lessons",
+    "assess": "Assessment",
+    "robot": "Robot",
+    "parent": "Parents",
+    "start": "Start"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "lessons": "Lessons",
+    "tests": "Tests",
+    "aichat": "AI Chat",
+    "stats": "Statistics",
+    "profile": "Profile",
+    "settings": "Settings",
+    "students": "Students",
+    "users": "Users",
+    "system": "System",
+    "monitoring": "AI Monitoring"
+  },
+  "roles": {
+    "admin": "Admin",
+    "teacher": "Teacher",
+    "student": "Student",
+    "switch": "Switch role"
+  },
+  "auth": {
+    "loginTitle": "Sign in to your account",
+    "loginSubtitle": "Welcome back to Future School",
+    "registerTitle": "Create a new account",
+    "registerSubtitle": "Start your journey",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "selectRole": "Select role",
+    "demoNotice": "Demo mode — any email/password works",
+    "quickLogin": "Quick login"
+  },
+  "settings": {
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "notifications": "Notifications",
+    "system": "System settings",
+    "preferences": "Preferences"
+  },
+  "student": {
+    "todayLessons": "Today's lessons",
+    "progress": "Learning progress",
+    "weeklyActivity": "Weekly activity",
+    "askAi": "Ask AI...",
+    "startTest": "Start test",
+    "yourScore": "Your score",
+    "studyTime": "Study time",
+    "completed": "Completed",
+    "streak": "Day streak"
+  },
+  "teacher": {
+    "totalStudents": "Total students",
+    "avgScore": "Avg. score",
+    "activeTests": "Active tests",
+    "newLesson": "New lesson",
+    "createTest": "Create test",
+    "addQuestion": "Add question",
+    "viewResults": "View results",
+    "studentList": "Student list"
+  },
+  "admin": {
+    "totalUsers": "Total users",
+    "activeUsers": "Active users",
+    "systemHealth": "System health",
+    "addUser": "Add user",
+    "manage": "Manage",
+    "defaultLang": "Default language",
+    "defaultTheme": "Default theme"
+  },
+  "lessons": {
+    "mars": "Journey to Mars",
+    "egypt": "Ancient Egypt",
+    "atom": "World of Atoms",
+    "ocean": "Deep Ocean",
+    "ready": "Ready",
+    "enter": "Enter"
+  }
+}

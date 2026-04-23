@@ -1,0 +1,110 @@
+{
+  "brand": "Future 2030",
+  "common": {
+    "login": "Войти",
+    "register": "Регистрация",
+    "logout": "Выйти",
+    "email": "Эл. почта",
+    "password": "Пароль",
+    "name": "Имя",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "create": "Создать",
+    "search": "Поиск",
+    "back": "Назад",
+    "loading": "Загрузка...",
+    "welcome": "Добро пожаловать",
+    "online": "Онлайн",
+    "today": "Сегодня",
+    "minutes": "мин",
+    "hours": "час"
+  },
+  "nav": {
+    "home": "Главная",
+    "ai": "AI Учитель",
+    "vr": "VR Уроки",
+    "assess": "Оценка",
+    "robot": "Робот",
+    "parent": "Родители",
+    "start": "Начать"
+  },
+  "sidebar": {
+    "dashboard": "Панель",
+    "lessons": "Уроки",
+    "tests": "Тесты",
+    "aichat": "AI Чат",
+    "stats": "Статистика",
+    "profile": "Профиль",
+    "settings": "Настройки",
+    "students": "Ученики",
+    "users": "Пользователи",
+    "system": "Система",
+    "monitoring": "AI Мониторинг"
+  },
+  "roles": {
+    "admin": "Админ",
+    "teacher": "Учитель",
+    "student": "Ученик",
+    "switch": "Сменить роль"
+  },
+  "auth": {
+    "loginTitle": "Войдите в аккаунт",
+    "loginSubtitle": "Добро пожаловать в школу будущего",
+    "registerTitle": "Создайте новый аккаунт",
+    "registerSubtitle": "Начните своё путешествие",
+    "noAccount": "Нет аккаунта?",
+    "haveAccount": "Уже есть аккаунт?",
+    "selectRole": "Выберите роль",
+    "demoNotice": "Демо режим — любой email/пароль подходит",
+    "quickLogin": "Быстрый вход"
+  },
+  "settings": {
+    "language": "Язык",
+    "theme": "Тема",
+    "light": "Светлая",
+    "dark": "Тёмная",
+    "notifications": "Уведомления",
+    "system": "Системные настройки",
+    "preferences": "Предпочтения"
+  },
+  "student": {
+    "todayLessons": "Уроки на сегодня",
+    "progress": "Прогресс обучения",
+    "weeklyActivity": "Активность за неделю",
+    "askAi": "Спросите AI...",
+    "startTest": "Начать тест",
+    "yourScore": "Ваш балл",
+    "studyTime": "Время учёбы",
+    "completed": "Завершено",
+    "streak": "Дней подряд"
+  },
+  "teacher": {
+    "totalStudents": "Всего учеников",
+    "avgScore": "Средний балл",
+    "activeTests": "Активные тесты",
+    "newLesson": "Новый урок",
+    "createTest": "Создать тест",
+    "addQuestion": "Добавить вопрос",
+    "viewResults": "Результаты",
+    "studentList": "Список учеников"
+  },
+  "admin": {
+    "totalUsers": "Всего пользователей",
+    "activeUsers": "Активные",
+    "systemHealth": "Состояние системы",
+    "addUser": "Добавить",
+    "manage": "Управление",
+    "defaultLang": "Язык по умолчанию",
+    "defaultTheme": "Тема по умолчанию"
+  },
+  "lessons": {
+    "mars": "Путешествие на Марс",
+    "egypt": "Древний Египет",
+    "atom": "Мир атомов",
+    "ocean": "Глубины океана",
+    "ready": "Готов",
+    "enter": "Войти"
+  }
+}

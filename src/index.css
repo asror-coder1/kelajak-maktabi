@@ -1,0 +1,223 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+/* Future School 2030 — Futuristic neon design system */
+
+@layer base {
+  :root,
+  .light {
+    --background: 220 30% 97%;
+    --foreground: 230 35% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 230 35% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 35% 8%;
+
+    --primary: 185 90% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 280 70% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 20% 92%;
+    --muted-foreground: 220 15% 40%;
+
+    --accent: 320 80% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 80% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 85%;
+    --input: 220 20% 92%;
+    --ring: 185 90% 45%;
+
+    --radius: 0.75rem;
+
+    --neon-cyan: 185 85% 42%;
+    --neon-magenta: 320 75% 50%;
+    --neon-purple: 270 70% 55%;
+    --neon-blue: 220 80% 55%;
+    --neon-green: 145 70% 40%;
+
+    --gradient-hero: radial-gradient(ellipse at top, hsl(280 80% 90% / 0.6), transparent 60%), radial-gradient(ellipse at bottom, hsl(185 80% 88% / 0.5), transparent 60%), linear-gradient(180deg, hsl(220 30% 97%), hsl(220 30% 99%));
+    --gradient-neon: linear-gradient(135deg, hsl(var(--neon-cyan)), hsl(var(--neon-magenta)));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100% / 0.85), hsl(220 20% 96% / 0.7));
+    --gradient-text: linear-gradient(135deg, hsl(var(--neon-cyan)) 0%, hsl(var(--neon-purple)) 50%, hsl(var(--neon-magenta)) 100%);
+    --gradient-border: linear-gradient(135deg, hsl(var(--neon-cyan) / 0.5), hsl(var(--neon-magenta) / 0.5));
+
+    --glow-cyan: 0 0 16px hsl(var(--neon-cyan) / 0.4), 0 0 32px hsl(var(--neon-cyan) / 0.15);
+    --glow-magenta: 0 0 16px hsl(var(--neon-magenta) / 0.4), 0 0 32px hsl(var(--neon-magenta) / 0.15);
+    --glow-purple: 0 0 16px hsl(var(--neon-purple) / 0.35), 0 0 32px hsl(var(--neon-purple) / 0.12);
+    --glow-soft: 0 8px 32px hsl(var(--neon-cyan) / 0.1);
+
+    --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+    --sidebar-background: 220 30% 98%;
+    --sidebar-foreground: 230 35% 15%;
+    --sidebar-primary: 185 90% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 94%;
+    --sidebar-accent-foreground: 230 35% 15%;
+    --sidebar-border: 220 20% 88%;
+    --sidebar-ring: 185 90% 45%;
+  }
+
+  .dark {
+    --background: 230 35% 4%;
+    --foreground: 190 100% 95%;
+
+    --card: 230 30% 8%;
+    --card-foreground: 190 100% 95%;
+
+    --popover: 230 35% 6%;
+    --popover-foreground: 190 100% 95%;
+
+    --primary: 185 100% 55%;
+    --primary-foreground: 230 35% 4%;
+
+    --secondary: 280 100% 65%;
+    --secondary-foreground: 230 35% 4%;
+
+    --muted: 230 25% 14%;
+    --muted-foreground: 200 30% 70%;
+
+    --accent: 320 100% 60%;
+    --accent-foreground: 230 35% 4%;
+
+    --destructive: 0 90% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 190 60% 20%;
+    --input: 230 25% 12%;
+    --ring: 185 100% 55%;
+
+    --neon-cyan: 185 100% 55%;
+    --neon-magenta: 320 100% 60%;
+    --neon-purple: 280 100% 65%;
+    --neon-blue: 220 100% 60%;
+    --neon-green: 145 100% 55%;
+
+    --gradient-hero: radial-gradient(ellipse at top, hsl(280 100% 25% / 0.4), transparent 60%), radial-gradient(ellipse at bottom, hsl(185 100% 30% / 0.3), transparent 60%), linear-gradient(180deg, hsl(230 35% 4%), hsl(230 40% 2%));
+    --gradient-card: linear-gradient(145deg, hsl(230 30% 10% / 0.8), hsl(230 35% 6% / 0.6));
+    --gradient-border: linear-gradient(135deg, hsl(var(--neon-cyan) / 0.6), hsl(var(--neon-magenta) / 0.6));
+
+    --glow-cyan: 0 0 20px hsl(var(--neon-cyan) / 0.6), 0 0 40px hsl(var(--neon-cyan) / 0.3);
+    --glow-magenta: 0 0 20px hsl(var(--neon-magenta) / 0.6), 0 0 40px hsl(var(--neon-magenta) / 0.3);
+    --glow-purple: 0 0 20px hsl(var(--neon-purple) / 0.5), 0 0 40px hsl(var(--neon-purple) / 0.25);
+
+    --sidebar-background: 230 40% 5%;
+    --sidebar-foreground: 190 60% 85%;
+    --sidebar-primary: 185 100% 55%;
+    --sidebar-primary-foreground: 230 35% 4%;
+    --sidebar-accent: 230 30% 10%;
+    --sidebar-accent-foreground: 190 60% 90%;
+    --sidebar-border: 190 60% 18%;
+    --sidebar-ring: 185 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Rajdhani', system-ui, sans-serif;
+    background: var(--gradient-hero);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', system-ui, sans-serif;
+    letter-spacing: 0.02em;
+  }
+}
+
+@layer components {
+  .text-gradient {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  .neon-border {
+    position: relative;
+    background: var(--gradient-card);
+    border: 1px solid hsl(var(--neon-cyan) / 0.3);
+    backdrop-filter: blur(12px);
+  }
+
+  .neon-border::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    padding: 1px;
+    border-radius: inherit;
+    background: var(--gradient-border);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+            mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0.5;
+  }
+
+  .glow-cyan { box-shadow: var(--glow-cyan); }
+  .glow-magenta { box-shadow: var(--glow-magenta); }
+  .glow-purple { box-shadow: var(--glow-purple); }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(hsl(var(--neon-cyan) / 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--neon-cyan) / 0.08) 1px, transparent 1px);
+    background-size: 50px 50px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+  }
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  .animate-pulse-glow {
+    animation: pulse-glow 2.5s ease-in-out infinite;
+  }
+  .animate-typing::after {
+    content: '|';
+    animation: blink 1s step-end infinite;
+    color: hsl(var(--neon-cyan));
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px hsl(var(--neon-cyan) / 0.4), 0 0 40px hsl(var(--neon-cyan) / 0.2);
+  }
+  50% {
+    box-shadow: 0 0 30px hsl(var(--neon-cyan) / 0.7), 0 0 60px hsl(var(--neon-cyan) / 0.4);
+  }
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+@keyframes orbit {
+  from { transform: rotate(0deg) translateX(40px) rotate(0deg); }
+  to { transform: rotate(360deg) translateX(40px) rotate(-360deg); }
+}
